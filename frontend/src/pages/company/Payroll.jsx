@@ -275,7 +275,7 @@ function Settlement({ params, range, onOpenPayslip }) {
             const canPay = r.payroll && (r.state === 'draft' ? r.payroll.net_payable > 0 : r.payroll.outstanding > 0)
             const chips = [
               `${money(r.rate)}${t('common:common.perDay')}`,
-              t('wages.kpi.days', { count: r.days }),
+              t('wages.dayCount', { count: r.days }),
               r.ot_hours > 0 && `OT ${num(r.ot_hours, 1)}h`,
               r.advance_balance > 0 && `${t('wages.cols.advance')} ${money(r.advance_balance)}`,
               r.pending_days > 0 && `${t('wages.kpi.days', { count: r.pending_days })} ?`,

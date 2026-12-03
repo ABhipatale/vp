@@ -13,7 +13,8 @@
   "txnReference": "व्यवहार संदर्भ",
   "referenceUtr": "संदर्भ / UTR",
   "utrPh": "UTR / चेक क्रमांक",
-  "siteOptional": "साइट (ऐच्छिक)"
+  "siteOptional": "साइट (ऐच्छिक)",
+  "filters": "फिल्टर"
  },
  "clientType": {
   "advance": "आगाऊ",
@@ -763,7 +764,9 @@
    "legendToggle": "चिन्हे व मदत"
   },
   "period": "{{from}} – {{to}}",
-  "periodCol": "कालावधी"
+  "periodCol": "कालावधी",
+  "dayCount_one": "{{count}} दिवस",
+  "dayCount_other": "{{count}} दिवस"
  },
  "wa": {
   "title": "पगार संदेश पाठवा",

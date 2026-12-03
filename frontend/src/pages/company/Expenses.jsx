@@ -12,10 +12,10 @@ import { ConfirmDialog, FormDialog } from '@/components/ui/dialog'
 import { DropdownMenuItem } from '@/components/ui/dropdown'
 import { Field, Input, SearchInput, Select } from '@/components/ui/input'
 import { EmptyState, Skeleton } from '@/components/ui/misc'
-import { PageHeader, Toolbar } from '@/components/ui/page'
+import { PageHeader } from '@/components/ui/page'
 import { DataTable } from '@/components/ui/table'
 import { Donut, Legendish } from '@/components/charts'
-import { CATEGORY_COLORS, DateRange, EXPENSE_CATEGORIES, MobileRow, RowMenu, categoryLabel, pageMeta, useLookups } from './components/finance/shared'
+import { CATEGORY_COLORS, DateRange, EXPENSE_CATEGORIES, MobileRow, RowMenu, categoryLabel, pageMeta, useLookups, FilterBar } from './components/finance/shared'
 
 const EMPTY = { site_id: '', category: 'material', amount: '', expense_date: today(), vendor: '', description: '', reference: '' }
 const TONE = { material: 'primary', transportation: 'warning', equipment: 'info', subcontractor: 'violet', other: 'neutral' }
@@ -75,7 +75,7 @@ export default function Expenses() {
 
   return (
     <div className="space-y-6 animate-fade-in">
-      <PageHeader title={t('expenses.title')} description={t('expenses.description')}
+      <PageHeader title={t('expenses.title')} description={<span className="hidden sm:inline">{t('expenses.description')}</span>}
         actions={<Button className="w-full sm:w-auto" onClick={() => open(null)}><Plus />{t('expenses.add')}</Button>} />
 
       <div className="grid gap-6 xl:grid-cols-3">
@@ -89,7 +89,7 @@ export default function Expenses() {
         </Panel>
 
         <Card className="xl:col-span-2 xl:order-1">
-          <Toolbar>
+          <FilterBar>
             <SearchInput placeholder={t('expenses.searchPh')} value={filters.search} onChange={(e) => set('search', e.target.value)} className="sm:w-56" />
             <Select value={filters.site_id} onChange={(e) => set('site_id', e.target.value)} placeholder={t('common:common.allSites')} className="sm:w-48">
               {lookups.sites.map((s) => <option key={s.id} value={s.id}>{s.name}</option>)}
@@ -98,7 +98,7 @@ export default function Expenses() {
               {EXPENSE_CATEGORIES.map((c) => <option key={c} value={c}>{categoryLabel(c)}</option>)}
             </Select>
             <DateRange from={filters.from} to={filters.to} onChange={(r) => { setFilters((f) => ({ ...f, ...r })); setPage(1) }} />
-          </Toolbar>
+          </FilterBar>
           <div className="flex items-center justify-between border-b bg-muted/20 px-4 py-2.5 text-[13px] sm:px-5">
             <span className="text-muted-foreground">{t('expenses.count', { count: data?.list?.total ?? 0 })}</span>
             <span>{t('common:common.total')} <b className="tabular">{money(data?.total)}</b></span>

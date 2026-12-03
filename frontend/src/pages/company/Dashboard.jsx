@@ -30,7 +30,7 @@ function useIsPhone() {
 }
 
 const QUICK = [
-  { key: 'addWorker', to: '/employees', icon: UserPlus, tint: 'bg-blue-500/10 text-blue-600 dark:text-blue-400' },
+  { key: 'addWorker', to: '/employees?new=1', icon: UserPlus, tint: 'bg-blue-500/10 text-blue-600 dark:text-blue-400' },
   { key: 'attendance', to: '/attendance', icon: CalendarCheck2, tint: 'bg-emerald-500/10 text-emerald-600 dark:text-emerald-400' },
   { key: 'wages', to: '/payroll', icon: Wallet, tint: 'bg-violet-500/10 text-violet-600 dark:text-violet-400' },
   { key: 'expense', to: '/expenses', icon: Receipt, tint: 'bg-amber-500/10 text-amber-600 dark:text-amber-400' },

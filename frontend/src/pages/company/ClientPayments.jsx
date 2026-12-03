@@ -12,9 +12,9 @@ import { ConfirmDialog, FormDialog } from '@/components/ui/dialog'
 import { DropdownMenuItem } from '@/components/ui/dropdown'
 import { Field, Input, Select } from '@/components/ui/input'
 import { EmptyState } from '@/components/ui/misc'
-import { PageHeader, StatCard, Toolbar } from '@/components/ui/page'
+import { PageHeader, StatCard } from '@/components/ui/page'
 import { DataTable } from '@/components/ui/table'
-import { CLIENT_PAYMENT_TYPES, DateRange, MethodSelect, MobileRow, RowMenu, clientTypeLabel, methodLabel, pageMeta, useLookups } from './components/finance/shared'
+import { CLIENT_PAYMENT_TYPES, DateRange, MethodSelect, MobileRow, RowMenu, clientTypeLabel, methodLabel, pageMeta, useLookups, FilterBar } from './components/finance/shared'
 
 const EMPTY = { site_id: '', amount: '', received_on: today(), payment_type: 'running_bill', payment_method: 'bank_transfer', reference: '', notes: '' }
 const TYPE_TONE = { advance: 'violet', milestone: 'info', running_bill: 'primary', final: 'success', other: 'neutral' }
@@ -62,7 +62,7 @@ export default function ClientPayments() {
 
   return (
     <div className="space-y-6 animate-fade-in">
-      <PageHeader title={t('clientPayments.title')} description={t('clientPayments.description')}
+      <PageHeader title={t('clientPayments.title')} description={<span className="hidden sm:inline">{t('clientPayments.description')}</span>}
         actions={<Button className="w-full sm:w-auto" onClick={() => setForm({ ...EMPTY, site_id: filters.site_id })}><Plus />{t('clientPayments.record')}</Button>} />
 
       <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3">
@@ -72,7 +72,7 @@ export default function ClientPayments() {
       </div>
 
       <Card>
-        <Toolbar>
+        <FilterBar>
           <Select value={filters.site_id} onChange={(e) => set('site_id', e.target.value)} placeholder={t('common:common.allSites')} className="sm:w-56">
             {lookups.sites.map((s) => <option key={s.id} value={s.id}>{s.name}</option>)}
           </Select>
@@ -80,7 +80,7 @@ export default function ClientPayments() {
             {CLIENT_PAYMENT_TYPES.map((x) => <option key={x} value={x}>{clientTypeLabel(x)}</option>)}
           </Select>
           <DateRange from={filters.from} to={filters.to} onChange={(r) => { setFilters((f) => ({ ...f, ...r })); setPage(1) }} />
-        </Toolbar>
+        </FilterBar>
         <DataTable columns={columns} rows={data?.list?.data} loading={loading} error={error} onRetry={refetch} pagination={pageMeta(data?.list)} onPage={setPage}
           renderMobile={(p) => (
             <MobileRow left={p.site?.name} leftSub={`${fmtDate(p.received_on)} · ${methodLabel(p.payment_method)}`}

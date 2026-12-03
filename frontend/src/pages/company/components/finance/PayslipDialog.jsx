@@ -181,7 +181,7 @@ export default function PayslipDialog({ payrollId, open, onOpenChange, onChanged
                         <span className={cn('mt-2.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-md', a.kind === 'bonus' ? 'bg-success/10 text-success' : 'bg-destructive/10 text-destructive')} title={t(`payslip.${a.kind}`)}>
                           {a.kind === 'bonus' ? <Plus className="h-3.5 w-3.5" /> : <Minus className="h-3.5 w-3.5" />}
                         </span>
-                        <div className="grid min-w-0 flex-1 grid-cols-[1fr_6.5rem] gap-2">
+                        <div className="grid min-w-0 flex-1 gap-2 sm:grid-cols-[1fr_6.5rem]">
                           <Input value={a.label} maxLength={80} onChange={(e) => setLine(i, { label: e.target.value })} placeholder={a.kind === 'bonus' ? t('payslip.bonusPh') : t('payslip.deductionPh')} aria-label={t('payslip.lineLabel')} />
                           <Input type="number" inputMode="decimal" min="0" step="1" value={a.amount} onChange={(e) => setLine(i, { amount: e.target.value })} placeholder="₹" aria-label={t('common:common.amount')} />
                         </div>

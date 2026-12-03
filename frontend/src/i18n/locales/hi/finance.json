@@ -13,7 +13,8 @@
   "txnReference": "लेनदेन संदर्भ",
   "referenceUtr": "संदर्भ / UTR",
   "utrPh": "UTR / चेक नंबर",
-  "siteOptional": "साइट (वैकल्पिक)"
+  "siteOptional": "साइट (वैकल्पिक)",
+  "filters": "फ़िल्टर"
  },
  "clientType": {
   "advance": "अग्रिम",
@@ -763,7 +764,9 @@
    "legendToggle": "संकेत और मदद"
   },
   "period": "{{from}} – {{to}}",
-  "periodCol": "अवधि"
+  "periodCol": "अवधि",
+  "dayCount_one": "{{count}} दिन",
+  "dayCount_other": "{{count}} दिन"
  },
  "wa": {
   "title": "मज़दूरी संदेश भेजें",

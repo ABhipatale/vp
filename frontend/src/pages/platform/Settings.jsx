@@ -83,7 +83,7 @@ export default function PlatformSettings() {
   return (
     <form onSubmit={save} className="animate-fade-in">
       <PageHeader title={t('settings.title')} description={t('settings.description')}
-        actions={<Button type="submit" loading={m.loading}><Save />{t('common:actions.saveChanges')}</Button>} />
+        actions={<Button type="submit" className="max-sm:hidden" loading={m.loading}><Save />{t('common:actions.saveChanges')}</Button>} />
       <div className="grid gap-6 lg:grid-cols-2">
         <Panel title={<span className="flex items-center gap-2"><Globe className="h-4 w-4 text-primary" />{t('settings.branding')}</span>} description={t('settings.brandingDesc')}>
           <div className="space-y-4">

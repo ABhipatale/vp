@@ -215,5 +215,15 @@
   "equipment": "Equipment",
   "subcontractor": "Subcontractor",
   "other": "Other"
+ },
+ "install": {
+  "title": "Install Workforce360",
+  "text": "Add it to your home screen — opens like an app, full screen, and loads fast.",
+  "action": "Install app",
+  "later": "Not now",
+  "howTo": "How to install",
+  "ios1": "Tap the Share button in Safari",
+  "ios2": "Choose “Add to Home Screen”",
+  "ios3": "Tap Add — done"
  }
 }

@@ -33,7 +33,7 @@ step "Preparing backend (production libraries only)"
 mkdir -p "$TMP/vp-backend"
 rsync -a \
   --exclude='.env' --exclude='.env.*' --exclude='vendor' --exclude='node_modules' --exclude='tests' \
-  --exclude='public' --exclude='phpunit.xml' --exclude='.git*' --exclude='*.log' --exclude='.phpunit*' \
+  --exclude='public' --exclude='package.json' --exclude='vite.config.js' --exclude='README.md' --exclude='phpunit.xml' --exclude='.git*' --exclude='*.log' --exclude='.phpunit*' \
   --exclude='storage/logs/*' --exclude='storage/framework/cache/data/*' --exclude='storage/framework/sessions/*' \
   --exclude='storage/framework/views/*' --exclude='storage/app/backups/*' --exclude='storage/app/public/*' \
   --exclude='bootstrap/cache/*.php' --exclude='database/*.sqlite' \

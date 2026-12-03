@@ -7,6 +7,7 @@ import Logo from './Logo'
 import Notifications from './Notifications'
 import UserMenu from './UserMenu'
 import { OfflineBanner } from './AppShell'
+import InstallBanner from './InstallBanner'
 
 /** Mobile-first shell for employees with a bottom tab bar. */
 export default function EmployeeShell() {
@@ -27,6 +28,7 @@ export default function EmployeeShell() {
         </div>
       </header>
       <main className="mx-auto w-full max-w-xl px-4 pb-28 pt-4">
+        <InstallBanner className="mb-4" />
         <Outlet />
       </main>
       <nav className="glass safe-bottom fixed inset-x-0 bottom-0 z-30 border-t">

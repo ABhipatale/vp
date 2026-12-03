@@ -12,6 +12,7 @@ import Logo from './Logo'
 import Notifications from './Notifications'
 import UserMenu from './UserMenu'
 import CommandMenu from './CommandMenu'
+import InstallBanner from './InstallBanner'
 import LanguageSwitcher from './LanguageSwitcher'
 
 export function useOnline() {
@@ -199,6 +200,7 @@ export default function AppShell() {
         </header>
         <main className="page-wash relative">
           <div className="mx-auto w-full max-w-[1360px] px-4 pb-28 pt-5 sm:px-6 sm:pt-6 lg:px-8 lg:py-8 lg:pb-8">
+          <InstallBanner className="mb-5 lg:hidden" />
           <Outlet />
           </div>
         </main>

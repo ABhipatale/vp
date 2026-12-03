@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { ChevronLeft, ChevronRight, MoreHorizontal } from 'lucide-react'
+import { ChevronDown, ChevronLeft, ChevronRight, MoreHorizontal, SlidersHorizontal } from 'lucide-react'
 import { format, addMonths, parse } from 'date-fns'
 import i18n from '@/i18n'
 import { api } from '@/lib/api'
@@ -97,6 +97,23 @@ export function MobileRow({ left, leftSub, right, rightSub, lead, trail }) {
         {rightSub && <div className="mt-0.5 flex justify-end text-[12px] text-muted-foreground">{rightSub}</div>}
       </div>
       {trail}
+    </div>
+  )
+}
+
+/** Filter toolbar: always open on tablet/desktop; on phones it folds behind one "Filters" row to keep the list in view. */
+export function FilterBar({ children, activeCount = 0 }) {
+  const { t } = useTranslation('finance')
+  const [open, setOpen] = useState(false)
+  return (
+    <div className="border-b">
+      <button type="button" onClick={() => setOpen((o) => !o)} aria-expanded={open}
+        className="flex min-h-12 w-full items-center gap-2 px-4 text-[13.5px] font-medium sm:hidden">
+        <SlidersHorizontal className="h-4 w-4 text-muted-foreground" />{t('shared.filters')}
+        {activeCount > 0 && <span className="rounded-full bg-primary px-1.5 py-px text-[10.5px] font-semibold text-primary-foreground">{activeCount}</span>}
+        <ChevronDown className={cn('ml-auto h-4 w-4 text-muted-foreground transition-transform', open && 'rotate-180')} />
+      </button>
+      <div className={cn('flex-col gap-2 p-3 sm:flex sm:flex-row sm:flex-wrap sm:items-center sm:p-4', open ? 'flex border-t sm:border-t-0' : 'hidden')}>{children}</div>
     </div>
   )
 }

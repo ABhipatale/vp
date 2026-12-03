@@ -13,7 +13,8 @@
   "txnReference": "Transaction reference",
   "referenceUtr": "Reference / UTR",
   "utrPh": "UTR / cheque no.",
-  "siteOptional": "Site (optional)"
+  "siteOptional": "Site (optional)",
+  "filters": "Filters"
  },
  "clientType": {
   "advance": "Advance",
@@ -763,7 +764,9 @@
    "legendToggle": "Legend & help"
   },
   "period": "{{from}} – {{to}}",
-  "periodCol": "Period"
+  "periodCol": "Period",
+  "dayCount_one": "{{count}} day",
+  "dayCount_other": "{{count}} days"
  },
  "wa": {
   "title": "Send wage message",

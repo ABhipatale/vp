@@ -11,9 +11,9 @@ import { ConfirmDialog, FormDialog } from '@/components/ui/dialog'
 import { DropdownMenuItem } from '@/components/ui/dropdown'
 import { Field, Input, SearchInput, Select } from '@/components/ui/input'
 import { Avatar, EmptyState, Progress, Skeleton } from '@/components/ui/misc'
-import { PageHeader, StatCard, Toolbar } from '@/components/ui/page'
+import { PageHeader, StatCard } from '@/components/ui/page'
 import { DataTable } from '@/components/ui/table'
-import { DateRange, MethodSelect, MobileRow, RowMenu, methodLabel, pageMeta, useLookups } from './components/finance/shared'
+import { DateRange, MethodSelect, MobileRow, RowMenu, methodLabel, pageMeta, useLookups, FilterBar } from './components/finance/shared'
 
 const EMPTY = { employee_id: '', site_id: '', amount: '', given_on: today(), payment_method: 'cash', reference: '', notes: '' }
 
@@ -67,7 +67,7 @@ export default function Advances() {
 
   return (
     <div className="space-y-6 animate-fade-in">
-      <PageHeader title={tr('advances.title')} description={tr('advances.description')}
+      <PageHeader title={tr('advances.title')} description={<span className="hidden sm:inline">{tr('advances.description')}</span>}
         actions={<Button className="w-full sm:w-auto" onClick={() => setForm({ ...EMPTY })}><Plus />{tr('advances.give')}</Button>} />
 
       <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3">
@@ -78,13 +78,13 @@ export default function Advances() {
 
       <div className="grid gap-6 xl:grid-cols-3">
         <Card className="xl:col-span-2">
-          <Toolbar>
+          <FilterBar>
             <SearchInput placeholder={tr('payroll.searchEmployee')} value={filters.search} onChange={(e) => set('search', e.target.value)} className="sm:w-52" />
             <Select value={filters.status} onChange={(e) => set('status', e.target.value)} placeholder={tr('common:common.allStatuses')} className="sm:w-44">
               {['outstanding', 'partially_recovered', 'recovered'].map((x) => <option key={x} value={x}>{tr(`common:status.${x}`)}</option>)}
             </Select>
             <DateRange from={filters.from} to={filters.to} onChange={(r) => { setFilters((f) => ({ ...f, ...r })); setPage(1) }} />
-          </Toolbar>
+          </FilterBar>
           <DataTable columns={columns} rows={data?.list?.data} loading={loading} error={error} onRetry={refetch} pagination={pageMeta(data?.list)} onPage={setPage}
             renderMobile={(a) => (
               <MobileRow lead={<Avatar name={a.employee?.name} className="h-8 w-8" />} left={a.employee?.name}

@@ -10,22 +10,22 @@ const MR_DAYS_SHORT = ['रवि', 'सोम', 'मंगळ', 'बुध', '�
 const MR_DAYS_NARROW = ['र', 'सो', 'मं', 'बु', 'गु', 'शु', 'श']
 
 const MR_DISTANCE = {
-  lessThanXSeconds: ['१ सेकंदापेक्षा कमी', '{{count}} सेकंदांपेक्षा कमी'],
-  xSeconds: ['१ सेकंद', '{{count}} सेकंद'],
+  lessThanXSeconds: ['1 सेकंदापेक्षा कमी', '{{count}} सेकंदांपेक्षा कमी'],
+  xSeconds: ['1 सेकंद', '{{count}} सेकंद'],
   halfAMinute: ['अर्धा मिनिट', 'अर्धा मिनिट'],
-  lessThanXMinutes: ['१ मिनिटापेक्षा कमी', '{{count}} मिनिटांपेक्षा कमी'],
-  xMinutes: ['१ मिनिट', '{{count}} मिनिटे'],
-  aboutXHours: ['सुमारे १ तास', 'सुमारे {{count}} तास'],
-  xHours: ['१ तास', '{{count}} तास'],
-  xDays: ['१ दिवस', '{{count}} दिवस'],
-  aboutXWeeks: ['सुमारे १ आठवडा', 'सुमारे {{count}} आठवडे'],
-  xWeeks: ['१ आठवडा', '{{count}} आठवडे'],
-  aboutXMonths: ['सुमारे १ महिना', 'सुमारे {{count}} महिने'],
-  xMonths: ['१ महिना', '{{count}} महिने'],
-  aboutXYears: ['सुमारे १ वर्ष', 'सुमारे {{count}} वर्षे'],
-  xYears: ['१ वर्ष', '{{count}} वर्षे'],
-  overXYears: ['१ वर्षापेक्षा जास्त', '{{count}} वर्षांपेक्षा जास्त'],
-  almostXYears: ['जवळपास १ वर्ष', 'जवळपास {{count}} वर्षे'],
+  lessThanXMinutes: ['1 मिनिटापेक्षा कमी', '{{count}} मिनिटांपेक्षा कमी'],
+  xMinutes: ['1 मिनिट', '{{count}} मिनिटे'],
+  aboutXHours: ['सुमारे 1 तास', 'सुमारे {{count}} तास'],
+  xHours: ['1 तास', '{{count}} तास'],
+  xDays: ['1 दिवस', '{{count}} दिवस'],
+  aboutXWeeks: ['सुमारे 1 आठवडा', 'सुमारे {{count}} आठवडे'],
+  xWeeks: ['1 आठवडा', '{{count}} आठवडे'],
+  aboutXMonths: ['सुमारे 1 महिना', 'सुमारे {{count}} महिने'],
+  xMonths: ['1 महिना', '{{count}} महिने'],
+  aboutXYears: ['सुमारे 1 वर्ष', 'सुमारे {{count}} वर्षे'],
+  xYears: ['1 वर्ष', '{{count}} वर्षे'],
+  overXYears: ['1 वर्षापेक्षा जास्त', '{{count}} वर्षांपेक्षा जास्त'],
+  almostXYears: ['जवळपास 1 वर्ष', 'जवळपास {{count}} वर्षे'],
 }
 
 const pick = (arr, width) => arr

@@ -1,5 +1,5 @@
-import { useState } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { useEffect, useState } from 'react'
+import { useNavigate, useSearchParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { Eye, KeyRound, MoreHorizontal, Pencil, Trash2, UserPlus, Users, UserX, SlidersHorizontal, ChevronDown } from 'lucide-react'
 import { useApi, useDebounced } from '@/hooks/useApi'
@@ -28,7 +28,12 @@ export default function Employees() {
   const [page, setPage] = useState(1)
   const q = useDebounced(search)
   const { data, loading, error, refetch } = useApi('/company/employees', { params: { search: q, ...filters, page, per_page: 15 } })
-  const [form, setForm] = useState({ open: false, employee: null })
+  const [urlParams, setUrlParams] = useSearchParams()
+  const [form, setForm] = useState({ open: urlParams.get('new') === '1', employee: null }) // /employees?new=1 opens "Add worker"
+  useEffect(() => {
+    if (urlParams.get('new') === '1') setUrlParams((p) => { const n = new URLSearchParams(p); n.delete('new'); return n }, { replace: true })
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
   const [confirm, setConfirm] = useState(null)
   const m = useMutation()
 
