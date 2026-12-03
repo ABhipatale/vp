@@ -56,7 +56,8 @@ export default defineConfig({
       },
       workbox: {
         navigateFallback: '/index.html',
-        navigateFallbackDenylist: [/^\/api\//, /^\/storage\//],
+        // Server-side URLs must never be answered with the app shell
+        navigateFallbackDenylist: [/^\/api\//, /^\/storage\//, /^\/up$/, /\.php$/],
         globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
         runtimeCaching: [
           {

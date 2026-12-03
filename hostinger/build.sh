@@ -8,6 +8,10 @@
 #   CREDENTIALS.txt             → first Super Admin login (keep private)
 set -euo pipefail
 
+# Usage:  ./hostinger/build.sh            full package (frontend + backend + database + new admin password)
+#         ./hostinger/build.sh frontend   ONLY the frontend zip — safe for updates (keeps your data, password and .env)
+MODE="${1:-all}"
+
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 OUT="$ROOT/hostinger"
 TMP="$(mktemp -d)"
@@ -25,8 +29,16 @@ mkdir -p "$TMP/fe"
 cp -R "$ROOT/frontend/dist/." "$TMP/fe/"
 cp "$OUT/templates/index.php" "$TMP/fe/index.php"
 cp "$OUT/templates/htaccess.txt" "$TMP/fe/.htaccess"
+cp "$OUT/check.php" "$TMP/fe/check.php"   # server self-check; delete from the server once everything is green
 rm -f "$OUT/workforce360-frontend.zip"
 ( cd "$TMP/fe" && zip -qr "$OUT/workforce360-frontend.zip" . -x '.DS_Store' )
+
+if [ "$MODE" = "frontend" ]; then
+  step "Done (frontend only)"
+  ls -lh "$OUT/workforce360-frontend.zip" | awk '{print "  " $5 "  " $9}'
+  echo "  Upload and extract it into public_html/vp (overwrite). Nothing else changes."
+  exit 0
+fi
 
 # ───────────────────────── 2. Backend ─────────────────────────
 step "Preparing backend (production libraries only)"
