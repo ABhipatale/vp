@@ -1,0 +1,11 @@
+node_modules/
+frontend/dist/
+frontend/dev-dist/
+frontend/.env
+backend/.env
+backend/vendor/
+backend/storage/app/backups/
+.DS_Store
+hostinger/CREDENTIALS.txt
+hostinger/*.zip
+hostinger/database.sql

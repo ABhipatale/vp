@@ -1,0 +1,114 @@
+{
+ "liveAttendance": "लाइव्ह हजेरी",
+ "review": {
+  "title_one": "{{count}} बाब तुमच्या पुनरावलोकनासाठी",
+  "title_other": "{{count}} बाबी तुमच्या पुनरावलोकनासाठी",
+  "detail": "{{attendance}} हजेरी · {{corrections}} दुरुस्त्या · {{leaves}} रजा",
+  "action": "पुनरावलोकन करा"
+ },
+ "workforce": {
+  "title": "आजचे मनुष्यबळ",
+  "liveBoard": "लाइव्ह बोर्ड",
+  "total": "एकूण कर्मचारी",
+  "activeHint": "{{count}} सक्रिय",
+  "present": "हजर",
+  "presentHint": "{{rate}}% हजेरी",
+  "absent": "गैरहजर",
+  "absentHint": "{{leave}} रजेवर · {{late}} उशिरा",
+  "onShift": "आता ड्युटीवर",
+  "onShiftHint": "पंच इन, पंच आउट बाकी",
+  "sites": "साइट्स",
+  "sitesHint": "{{count}} सक्रिय",
+  "wagesToday": "आजची हजेरी",
+  "wagesTodayHint_one": "{{count}} कामगाराची दैनिक हजेरी",
+  "wagesTodayHint_other": "{{count}} कामगारांची दैनिक हजेरी",
+  "wagesTodayEst_one": "{{count}} कामगार · ड्युटीवरील अंदाजासह",
+  "wagesTodayEst_other": "{{count}} कामगार · ड्युटीवरील अंदाजासह"
+ },
+ "finance": {
+  "title": "आर्थिक · या महिन्यात आतापर्यंत",
+  "reports": "अहवाल",
+  "revenue": "उत्पन्न",
+  "revenueHint": "क्लायंटकडून मिळालेले पेमेंट",
+  "expenses": "एकूण खर्च",
+  "expensesHint": "मजुरी {{labour}} · साइट {{site}}",
+  "profit": "निव्वळ नफा",
+  "margin": "{{value}} मार्जिन",
+  "noRevenue": "अजून उत्पन्न नाही",
+  "payroll": "पगार",
+  "payrollHint": "एकूण, चालू महिना",
+  "advances": "बाकी उचल",
+  "advancesHint": "वसुली बाकी",
+  "unpaidWages": "बाकी पगार",
+  "unpaidWagesHint": "कमावलेला, अजून न दिलेला"
+ },
+ "attendance": {
+  "title": "हजेरी",
+  "description": "स्थितीनुसार दैनंदिन संख्या · मागील 14 दिवस",
+  "onTime": "वेळेवर",
+  "late": "उशिरा",
+  "halfDay": "अर्धा दिवस",
+  "leave": "रजा",
+  "absent": "गैरहजर",
+  "empty": "अजून हजेरी नाही"
+ },
+ "sites": {
+  "title": "साइट नफा",
+  "description": "या महिन्यात आतापर्यंत",
+  "all": "सर्व साइट्स",
+  "rev": "उत्पन्न",
+  "cost": "खर्च",
+  "revenue": "उत्पन्न",
+  "costLabel": "खर्च",
+  "margin": "{{value}}% मार्जिन",
+  "empty": "सक्रिय साइट नाही",
+  "emptyText": "नफा पाहण्यासाठी साइट तयार करा."
+ },
+ "map": {
+  "title": "लाइव्ह नकाशा",
+  "description": "आजची पंच ठिकाणे आणि साइट जिओफेन्स",
+  "open": "नकाशा उघडा",
+  "onShift": "ड्युटीवर",
+  "completed": "पूर्ण",
+  "outside": "जिओफेन्सबाहेर",
+  "in": "इन",
+  "out": "आउट"
+ },
+ "tx": {
+  "title": "अलीकडील व्यवहार",
+  "empty": "अजून व्यवहार नाहीत",
+  "client_payment": "{{site}} कडून पेमेंट",
+  "expense": "{{category}} · {{site}}",
+  "advance": "उचल · {{name}}",
+  "salary": "पगार · {{name}}"
+ },
+ "today": {
+  "title": "आजची हजेरी",
+  "viewAll": "सर्व पहा",
+  "employee": "कर्मचारी",
+  "site": "साइट",
+  "inOut": "इन → आउट",
+  "status": "स्थिती",
+  "now": "आता",
+  "outside": "जिओफेन्सबाहेर",
+  "empty": "अजून कोणी पंच इन केलेले नाही",
+  "emptyText": "पंच येथे रिअल टाइममध्ये दिसतील."
+ },
+ "trend": {
+  "title": "उत्पन्न विरुद्ध खर्च",
+  "description": "मागील 6 महिने",
+  "labour": "मजुरी",
+  "expenses": "खर्च",
+  "revenue": "उत्पन्न",
+  "profit": "नफा"
+ },
+ "quick": {
+  "title": "जलद कृती",
+  "addWorker": "कामगार जोडा",
+  "attendance": "हजेरी",
+  "wages": "पगार",
+  "expense": "खर्च जोडा",
+  "advance": "उचल द्या",
+  "reports": "अहवाल"
+ }
+}

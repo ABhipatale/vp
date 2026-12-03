@@ -1,0 +1,114 @@
+{
+ "liveAttendance": "Live attendance",
+ "review": {
+  "title_one": "{{count}} item needs your review",
+  "title_other": "{{count}} items need your review",
+  "detail": "{{attendance}} attendance · {{corrections}} corrections · {{leaves}} leave",
+  "action": "Review"
+ },
+ "workforce": {
+  "title": "Workforce today",
+  "liveBoard": "Live board",
+  "total": "Total employees",
+  "activeHint": "{{count}} active",
+  "present": "Present",
+  "presentHint": "{{rate}}% attendance",
+  "absent": "Absent",
+  "absentHint": "{{leave}} on leave · {{late}} late",
+  "onShift": "On shift now",
+  "onShiftHint": "Punched in, not out",
+  "sites": "Sites",
+  "sitesHint": "{{count}} active",
+  "wagesToday": "Today's wages (हजेरी)",
+  "wagesTodayHint_one": "{{count}} worker's daily wage",
+  "wagesTodayHint_other": "{{count}} workers' daily wages",
+  "wagesTodayEst_one": "{{count}} worker · incl. on-shift estimate",
+  "wagesTodayEst_other": "{{count}} workers · incl. on-shift estimate"
+ },
+ "finance": {
+  "title": "Finance · month to date",
+  "reports": "Reports",
+  "revenue": "Revenue",
+  "revenueHint": "Client payments received",
+  "expenses": "Total expenses",
+  "expensesHint": "Labour {{labour}} · Site {{site}}",
+  "profit": "Net profit",
+  "margin": "{{value}} margin",
+  "noRevenue": "No revenue yet",
+  "payroll": "Payroll",
+  "payrollHint": "Gross, current month",
+  "advances": "Advances outstanding",
+  "advancesHint": "To be recovered",
+  "unpaidWages": "Unpaid wages",
+  "unpaidWagesHint": "Earned, not yet paid"
+ },
+ "attendance": {
+  "title": "Attendance",
+  "description": "Daily headcount by status · last 14 days",
+  "onTime": "On time",
+  "late": "Late",
+  "halfDay": "Half day",
+  "leave": "Leave",
+  "absent": "Absent",
+  "empty": "No attendance yet"
+ },
+ "sites": {
+  "title": "Site profitability",
+  "description": "Month to date",
+  "all": "All sites",
+  "rev": "Rev",
+  "cost": "Cost",
+  "revenue": "Revenue",
+  "costLabel": "Cost",
+  "margin": "{{value}}% margin",
+  "empty": "No active sites",
+  "emptyText": "Create a site to track profitability."
+ },
+ "map": {
+  "title": "Live map",
+  "description": "Today's punch locations and site geofences",
+  "open": "Open map",
+  "onShift": "On shift",
+  "completed": "Completed",
+  "outside": "Outside geofence",
+  "in": "in",
+  "out": "out"
+ },
+ "tx": {
+  "title": "Recent transactions",
+  "empty": "No transactions yet",
+  "client_payment": "Payment from {{site}}",
+  "expense": "{{category}} · {{site}}",
+  "advance": "Advance · {{name}}",
+  "salary": "Salary · {{name}}"
+ },
+ "today": {
+  "title": "Today's attendance",
+  "viewAll": "View all",
+  "employee": "Employee",
+  "site": "Site",
+  "inOut": "In → Out",
+  "status": "Status",
+  "now": "now",
+  "outside": "Outside geofence",
+  "empty": "No one has punched in yet",
+  "emptyText": "Punches appear here in real time."
+ },
+ "trend": {
+  "title": "Revenue vs cost",
+  "description": "Last 6 months",
+  "labour": "Labour",
+  "expenses": "Expenses",
+  "revenue": "Revenue",
+  "profit": "Profit"
+ },
+ "quick": {
+  "title": "Quick actions",
+  "addWorker": "Add worker",
+  "attendance": "Attendance",
+  "wages": "Wages",
+  "expense": "Add expense",
+  "advance": "Give advance",
+  "reports": "Reports"
+ }
+}

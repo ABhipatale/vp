@@ -1,0 +1,114 @@
+{
+ "liveAttendance": "लाइव उपस्थिति",
+ "review": {
+  "title_one": "{{count}} आइटम आपकी समीक्षा के लिए",
+  "title_other": "{{count}} आइटम आपकी समीक्षा के लिए",
+  "detail": "{{attendance}} उपस्थिति · {{corrections}} सुधार · {{leaves}} छुट्टी",
+  "action": "समीक्षा करें"
+ },
+ "workforce": {
+  "title": "आज का कार्यबल",
+  "liveBoard": "लाइव बोर्ड",
+  "total": "कुल कर्मचारी",
+  "activeHint": "{{count}} सक्रिय",
+  "present": "उपस्थित",
+  "presentHint": "{{rate}}% उपस्थिति",
+  "absent": "अनुपस्थित",
+  "absentHint": "{{leave}} छुट्टी पर · {{late}} देर से",
+  "onShift": "अभी ड्यूटी पर",
+  "onShiftHint": "पंच इन, पंच आउट बाकी",
+  "sites": "साइटें",
+  "sitesHint": "{{count}} सक्रिय",
+  "wagesToday": "आज की हाज़िरी मज़दूरी",
+  "wagesTodayHint_one": "{{count}} कर्मचारी की दैनिक मज़दूरी",
+  "wagesTodayHint_other": "{{count}} कर्मचारियों की दैनिक मज़दूरी",
+  "wagesTodayEst_one": "{{count}} कर्मचारी · ड्यूटी पर अनुमान सहित",
+  "wagesTodayEst_other": "{{count}} कर्मचारी · ड्यूटी पर अनुमान सहित"
+ },
+ "finance": {
+  "title": "वित्त · इस महीने अब तक",
+  "reports": "रिपोर्ट",
+  "revenue": "आय",
+  "revenueHint": "क्लाइंट से प्राप्त भुगतान",
+  "expenses": "कुल खर्च",
+  "expensesHint": "मज़दूरी {{labour}} · साइट {{site}}",
+  "profit": "शुद्ध लाभ",
+  "margin": "{{value}} मार्जिन",
+  "noRevenue": "अभी कोई आय नहीं",
+  "payroll": "वेतन",
+  "payrollHint": "सकल, चालू माह",
+  "advances": "बकाया अग्रिम",
+  "advancesHint": "वसूली बाकी",
+  "unpaidWages": "बकाया मज़दूरी",
+  "unpaidWagesHint": "कमाई हुई, भुगतान बाकी"
+ },
+ "attendance": {
+  "title": "उपस्थिति",
+  "description": "स्थिति अनुसार दैनिक संख्या · पिछले 14 दिन",
+  "onTime": "समय पर",
+  "late": "देर से",
+  "halfDay": "आधा दिन",
+  "leave": "छुट्टी",
+  "absent": "अनुपस्थित",
+  "empty": "अभी कोई उपस्थिति नहीं"
+ },
+ "sites": {
+  "title": "साइट लाभप्रदता",
+  "description": "इस महीने अब तक",
+  "all": "सभी साइटें",
+  "rev": "आय",
+  "cost": "लागत",
+  "revenue": "आय",
+  "costLabel": "लागत",
+  "margin": "{{value}}% मार्जिन",
+  "empty": "कोई सक्रिय साइट नहीं",
+  "emptyText": "लाभ ट्रैक करने के लिए साइट बनाएँ।"
+ },
+ "map": {
+  "title": "लाइव मैप",
+  "description": "आज के पंच स्थान और साइट जियोफ़ेंस",
+  "open": "मैप खोलें",
+  "onShift": "ड्यूटी पर",
+  "completed": "पूर्ण",
+  "outside": "जियोफ़ेंस के बाहर",
+  "in": "इन",
+  "out": "आउट"
+ },
+ "tx": {
+  "title": "हाल के लेनदेन",
+  "empty": "अभी कोई लेनदेन नहीं",
+  "client_payment": "{{site}} से भुगतान",
+  "expense": "{{category}} · {{site}}",
+  "advance": "अग्रिम · {{name}}",
+  "salary": "वेतन · {{name}}"
+ },
+ "today": {
+  "title": "आज की उपस्थिति",
+  "viewAll": "सभी देखें",
+  "employee": "कर्मचारी",
+  "site": "साइट",
+  "inOut": "इन → आउट",
+  "status": "स्थिति",
+  "now": "अभी",
+  "outside": "जियोफ़ेंस के बाहर",
+  "empty": "अभी तक किसी ने पंच इन नहीं किया",
+  "emptyText": "पंच यहाँ रियल टाइम में दिखेंगे।"
+ },
+ "trend": {
+  "title": "आय बनाम लागत",
+  "description": "पिछले 6 महीने",
+  "labour": "मज़दूरी",
+  "expenses": "खर्च",
+  "revenue": "आय",
+  "profit": "लाभ"
+ },
+ "quick": {
+  "title": "त्वरित कार्य",
+  "addWorker": "कर्मचारी जोड़ें",
+  "attendance": "उपस्थिति",
+  "wages": "मज़दूरी",
+  "expense": "खर्च जोड़ें",
+  "advance": "अग्रिम दें",
+  "reports": "रिपोर्ट"
+ }
+}

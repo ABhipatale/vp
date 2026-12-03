@@ -1,0 +1,138 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 25% 97%;
+    --foreground: 222 47% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    --primary: 221 83% 53%;
+    --primary-foreground: 0 0% 100%;
+    --primary-soft: 214 100% 97%;
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 222 47% 15%;
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 9% 46%;
+    --accent: 220 14% 95%;
+    --accent-foreground: 222 47% 11%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 152 69% 31%;
+    --success-foreground: 0 0% 100%;
+    --warning: 32 95% 44%;
+    --warning-foreground: 0 0% 100%;
+    --info: 199 89% 40%;
+    --info-foreground: 0 0% 100%;
+    --border: 220 13% 91%;
+    --input: 220 13% 87%;
+    --ring: 221 83% 53%;
+    --radius: 0.625rem;
+    /* Sidebar is a deep navy brand surface in both themes */
+    --sidebar: 222 47% 11%;
+    --sidebar-foreground: 218 20% 72%;
+    --sidebar-border: 222 30% 18%;
+    --sidebar-accent: 222 35% 18%;
+    --chart-1: 221 83% 53%;
+    --chart-2: 168 64% 38%;
+    --chart-3: 36 92% 52%;
+    --chart-4: 215 20% 65%;
+    --chart-5: 350 72% 56%;
+    color-scheme: light;
+  }
+
+  .dark {
+    --background: 224 16% 6.5%;
+    --foreground: 220 14% 94%;
+    --card: 224 14% 9.5%;
+    --card-foreground: 220 14% 94%;
+    --popover: 224 14% 10.5%;
+    --popover-foreground: 220 14% 94%;
+    --primary: 217 91% 60%;
+    --primary-foreground: 0 0% 100%;
+    --primary-soft: 217 50% 15%;
+    --secondary: 224 12% 14%;
+    --secondary-foreground: 220 14% 92%;
+    --muted: 224 12% 13%;
+    --muted-foreground: 220 9% 60%;
+    --accent: 224 12% 14.5%;
+    --accent-foreground: 220 14% 94%;
+    --destructive: 0 72% 58%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 152 55% 45%;
+    --warning: 36 92% 55%;
+    --info: 199 89% 55%;
+    --border: 224 11% 16%;
+    --input: 224 11% 20%;
+    --ring: 217 91% 60%;
+    --sidebar: 224 20% 8%;
+    --sidebar-foreground: 220 12% 68%;
+    --sidebar-border: 224 14% 14%;
+    --sidebar-accent: 224 16% 14%;
+    --chart-1: 217 91% 62%;
+    --chart-2: 168 55% 45%;
+    --chart-3: 36 92% 58%;
+    --chart-4: 215 14% 45%;
+    --chart-5: 350 75% 62%;
+    color-scheme: dark;
+  }
+
+  * { @apply border-border; }
+  html { -webkit-tap-highlight-color: transparent; }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11', 'ss01';
+    letter-spacing: -0.006em;
+  }
+  ::selection { background: hsl(var(--primary) / 0.2); }
+  .tabular { font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+}
+
+@layer components {
+  /* Soft brand wash behind the top of each page */
+  .page-wash {
+    background:
+      radial-gradient(1200px 300px at 15% -60px, hsl(var(--primary) / 0.09), transparent 70%),
+      radial-gradient(900px 260px at 95% -80px, hsl(199 89% 48% / 0.07), transparent 70%);
+  }
+  .dark .page-wash {
+    background:
+      radial-gradient(1200px 300px at 15% -60px, hsl(var(--primary) / 0.12), transparent 70%),
+      radial-gradient(900px 260px at 95% -80px, hsl(199 89% 48% / 0.06), transparent 70%);
+  }
+  .icon-chip { @apply flex shrink-0 items-center justify-center rounded-md bg-primary/10 text-primary ring-1 ring-inset ring-primary/15; }
+  .scrollbar-thin::-webkit-scrollbar { width: 8px; height: 8px; }
+  .scrollbar-thin::-webkit-scrollbar-thumb { background: hsl(var(--border)); border-radius: 999px; }
+  .scrollbar-thin::-webkit-scrollbar-track { background: transparent; }
+  .bg-grid {
+    background-image: linear-gradient(hsl(var(--border) / .6) 1px, transparent 1px), linear-gradient(90deg, hsl(var(--border) / .6) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+  .glass { @apply bg-background/75 backdrop-blur-xl supports-[backdrop-filter]:bg-background/60; }
+  .safe-bottom { padding-bottom: max(env(safe-area-inset-bottom), 0.5rem); }
+}
+
+/* Leaflet theming */
+.dark .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(.9) contrast(.85) saturate(.6); }
+.leaflet-tile-pane { filter: saturate(.75); }
+.leaflet-container { font-family: inherit; background: hsl(var(--muted)); border-radius: inherit; z-index: 0; }
+.leaflet-popup-content-wrapper, .leaflet-popup-tip { background: hsl(var(--popover)); color: hsl(var(--popover-foreground)); box-shadow: 0 10px 30px -12px rgb(0 0 0 / .35); }
+.leaflet-popup-content { margin: 10px 12px; font-size: 12px; line-height: 1.45; }
+.leaflet-control-attribution { font-size: 9px; background: hsl(var(--background) / .7) !important; color: hsl(var(--muted-foreground)); }
+.leaflet-control-attribution a { color: hsl(var(--muted-foreground)); }
+.leaflet-bar a { background: hsl(var(--card)); color: hsl(var(--foreground)); border-color: hsl(var(--border)); }
+
+/* Devanagari (Hindi / Marathi): negative tracking breaks conjuncts and matras */
+html:lang(hi) body, html:lang(mr) body { letter-spacing: 0; line-height: 1.55; }
+html:lang(hi) [class*="tracking-"], html:lang(mr) [class*="tracking-"] { letter-spacing: 0 !important; }
+html:lang(hi) .uppercase, html:lang(mr) .uppercase { text-transform: none; }
+
+/* Mobile-first: 16px form text prevents iOS zoom-on-focus; comfortable tap targets */
+@media (max-width: 639px) {
+  input:not([type='checkbox']):not([type='radio']):not([type='range']), select, textarea { font-size: 16px !important; }
+  button, [role='button'], a { touch-action: manipulation; }
+}
+.pb-safe { padding-bottom: max(env(safe-area-inset-bottom), 0.75rem); }
